@@ -1,3 +1,5 @@
+[English](Home) · [Português (Brasil)](Home-pt-BR) · [Español](Home-es)
+
 # Zabbix Notifier
 
 A browser extension (Manifest V3) that polls the **Zabbix 7.0** API and shows operating-system notifications for new problems. It works on Chrome, Firefox, Opera, Vivaldi and Brave, needs no intermediate backend, and never changes data in Zabbix (read-only).
